@@ -62,13 +62,14 @@ Publications and Preprints
 
 Teaching
 ======
+* **PSTAT 172A** (TA, UCSB): Actuarial Statistics I (Winter 2027)
 * **PSTAT 173** (TA, UCSB): Risk Theory (Fall 2026)
 * **PSTAT 8** (TA, UCSB): Transition to Data Science, Probability and Statistics (Fall 2026)
 * **PSTAT 5A** (TA, UCSB): Understanding Data (Summer, Spring & Winter 2026, Fall 2025)
 * **PSTAT 5LS** (TA, UCSB): Statistics for Life Sciences (Fall 2025)
 
 <div class="last-updated">
-  Last updated: 2026.9.24
+  Last updated: 2026.12.4
 </div>
 
 <style>
