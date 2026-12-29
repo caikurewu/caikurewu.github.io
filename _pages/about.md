@@ -69,7 +69,7 @@ Teaching
 * **PSTAT 5LS** (TA, UCSB): Statistics for Life Sciences (Fall 2025)
 
 <div class="last-updated">
-  Last updated: 2026.12.4
+  Last updated: 2026.12.29
 </div>
 
 <style>
