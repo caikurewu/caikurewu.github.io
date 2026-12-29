@@ -12,7 +12,7 @@ I am **Cai Wu (吴偲)**, a 2nd-year PhD student at the [Department of Statistic
 
 My name is pronounced like **"Ts-eye Woo."** Starting in April 2026, I will publish under the name **Cai Kure Wu**. "Kure (呉)" is the romanized Japanese of my family name.
 
-My primary research interest lies in **Machine Learning** and **Reinforcement Learning**, as well as their applications in **Quantitative Finance**, **Decentralized Finance (DeFi)** and **Financial Technology (FinTech)**. Recently, I have also developed an interest in **E-sports Analytics**, especially in studying game mechanics and player performance in first-person shooter (FPS) games such as *Counter-Strike 2* and *Valorant*.
+I am particularly interested in understanding how strategic agents learn and interact in dynamic environments, how market mechanisms shape their behavior, and when learning dynamics lead to equilibrium outcomes. I approach these questions through the lens of game theory and market design, drawing on reinforcement learning and stochastic modeling. My applied interests span **finance** (DeFi and prediction markets) and **games** (multi-agent learning in imperfect-information games and esports analytics for first-person shooters).
 
 <!-- Here's the newest version of my CV updated on 2/27/2026: [How's your day!](https://caikurewu.github.io/files/CV.pdf) -->
 
